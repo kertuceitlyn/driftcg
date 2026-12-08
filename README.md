@@ -4,6 +4,8 @@ Animate a small drift Movie of approx 75 Seconds in which there are different ca
 We will stick to animating only the cars because human animation is very tricky to do and also very time consuming (even more than animating in general)
 
 # Scene Planning
+Initial planning, will probably change based on how the final terrain looks
+
 shot 01 - environment reveal, slow drone shot of the terrain and road
 
 shot 02 - car details
